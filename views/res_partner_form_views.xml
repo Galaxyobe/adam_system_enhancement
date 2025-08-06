@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_partner_form_inherit" model="ir.ui.view">
+            <field name="name">res.partner.form.inherit</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="base.view_partner_form"/>
+            <field name="arch" type="xml">
+                <!-- 公司 当x_translate_name字段有值时，隐藏原来的name字段 -->
+                <xpath expr="//field[@id='company']" position="replace">
+                    <field id="company" options="{'line_breaks': False}" widget="text" class="text-break" name="name"
+                           default_focus="1" placeholder="e.g. Lumber Inc" invisible="not is_company or x_translate_name"
+                           required="type == 'contact'"/>
+                    <field name="x_translate_name" invisible="not is_company"/>
+                </xpath>
+                <!-- 个人 当x_translate_name字段有值时，隐藏原来的name字段 -->
+                <xpath expr="//field[@id='individual']" position="replace">
+                    <field id="individual" options="{'line_breaks': False}" widget="text" class="text-break" name="name"
+                           default_focus="1" placeholder="e.g. Brandon Freeman" invisible="is_company or x_translate_name"
+                           required="type == 'contact'"/>
+                    <field name="x_translate_name" invisible="is_company"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

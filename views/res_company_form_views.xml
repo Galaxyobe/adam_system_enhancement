@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_company_form_inherit" model="ir.ui.view">
+            <field name="name">res.company.form.inherit</field>
+            <field name="model">res.company</field>
+            <field name="inherit_id" ref="base.view_company_form"/>
+            <field name="arch" type="xml">
+                <!-- 当x_translate_name字段有值时，隐藏原来的name字段 -->
+                <xpath expr="//h1/field[@name='name']" position="attributes">
+                    <attribute name="invisible">x_translate_name</attribute>
+                </xpath>
+                <!-- 在name字段后添加新的可翻译字段x_translate_name -->
+                <xpath expr="//h1/field[@name='name']" position="after">
+                    <h1><field name="x_translate_name"/></h1>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

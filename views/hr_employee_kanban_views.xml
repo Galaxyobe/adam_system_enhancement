@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_employee_kanban_inherit" model="ir.ui.view">
+            <field name="name">hr.employee.kanban.inherit</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.hr_kanban_view_employees"/>
+            <field name="arch" type="xml">
+                <!-- 替换kanban视图中的name字段显示逻辑 -->
+                <xpath expr="//field[@name='name']" position="replace">
+                            <field name="x_translate_name" placeholder="Employee's Name" class="fw-bold fs-5" invisible="not x_translate_name"/>
+                            <field name="name" placeholder="Employee's Name" class="fw-bold fs-5" invisible="x_translate_name"/>
+                </xpath>
+                <xpath expr="//field[@name='job_title']" position="before">
+                    <field name="x_employee_code"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

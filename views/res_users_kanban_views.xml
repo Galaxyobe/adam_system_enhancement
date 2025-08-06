@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_users_kanban_inherit" model="ir.ui.view">
+            <field name="name">res.users.kanban.inherit</field>
+            <field name="model">res.users</field>
+            <field name="inherit_id" ref="base.view_res_users_kanban"/>
+            <field name="arch" type="xml">
+                <!-- 替换看板视图中的name字段显示逻辑 -->
+                <xpath expr="//field[@name='name']" position="replace">
+                    <field class="fw-bold" name="x_display_name"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

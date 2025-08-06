@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_employee_form_inherit" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+                <!-- 当x_translate_name字段有值时，隐藏原来的name字段 -->
+                <xpath expr="//field[@name='name']" position="attributes">
+                    <attribute name="invisible">x_translate_name</attribute>
+                </xpath>
+                <!-- 在指定的h1标签内添加新的可翻译字段x_translate_name -->
+                <xpath expr="//h1/field[@name='name']" position="after">
+                    <field name="x_translate_name" placeholder="Employee's Multilingual Name" style="font-size: min(4vw, 2.6rem);"/>
+                </xpath>
+                <!-- 添加工号字段到表单视图 -->
+                <xpath expr="//field[@name='work_email']" position="before">
+                    <field name="x_employee_code"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

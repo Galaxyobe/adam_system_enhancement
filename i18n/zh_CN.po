@@ -1,0 +1,174 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* adam_system_enhancement
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-06 02:43+0000\n"
+"PO-Revision-Date: 2025-08-06 02:43+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: adam_system_enhancement
+#: model:ir.model,name:adam_system_enhancement.model_res_company
+msgid "Companies"
+msgstr "公司"
+
+#. module: adam_system_enhancement
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_partner_tree_inherit
+msgid "Company"
+msgstr "公司"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_res_company__x_translate_name
+msgid "Company Multilingual Name"
+msgstr "公司多语言名称"
+
+#. module: adam_system_enhancement
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_company_list_inherit
+msgid "Company Name"
+msgstr "公司名称"
+
+#. module: adam_system_enhancement
+#: model:ir.model,name:adam_system_enhancement.model_res_partner
+msgid "Contact"
+msgstr "联系人"
+
+#. module: adam_system_enhancement
+#: model:ir.model,name:adam_system_enhancement.model_hr_department
+msgid "Department"
+msgstr "部门"
+
+#. module: adam_system_enhancement
+#: model:ir.model,name:adam_system_enhancement.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "讨论频道"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_hr_employee__x_display_name
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_res_company__x_display_name
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_res_partner__x_display_name
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_res_users__x_display_name
+msgid "Display Multilingual Name"
+msgstr "显示多语言名称"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,help:adam_system_enhancement.field_hr_employee__x_display_name
+#: model:ir.model.fields,help:adam_system_enhancement.field_res_company__x_display_name
+#: model:ir.model.fields,help:adam_system_enhancement.field_res_partner__x_display_name
+#: model:ir.model.fields,help:adam_system_enhancement.field_res_users__x_display_name
+msgid ""
+"Display name: uses translated name if available, otherwise uses default "
+"name."
+msgstr "显示名称：如果可用，则使用翻译名称，否则使用默认名称。"
+
+#. module: adam_system_enhancement
+#: model:ir.model,name:adam_system_enhancement.model_hr_employee
+msgid "Employee"
+msgstr "员工"
+
+#. module: adam_system_enhancement
+#: model:ir.model,name:adam_system_enhancement.model_hr_employee_category
+msgid "Employee Category"
+msgstr "员工类别"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_hr_employee__x_employee_code
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_employee_filter_inherit
+msgid "Employee Code"
+msgstr "工号"
+
+#. module: adam_system_enhancement
+#. odoo-python
+#: code:addons/adam_system_enhancement/models/hr_employee.py:0
+msgid "Employee Code: '%s' already exists!"
+msgstr "工号：'%s' 已经存在！"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_hr_employee__x_translate_name
+msgid "Employee Multilingual Name"
+msgstr "员工的多语言姓名"
+
+#. module: adam_system_enhancement
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_employee_form_inherit
+msgid "Employee's Multilingual Name"
+msgstr "员工的多语言姓名"
+
+#. module: adam_system_enhancement
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_employee_kanban_inherit
+msgid "Employee's Name"
+msgstr "员工姓名"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_hr_employee__job_title
+msgid "Job Title"
+msgstr "工作头衔"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_discuss_channel__name
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_employee_list_inherit
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_partner_tree_inherit
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_users_list_inherit
+msgid "Name"
+msgstr "名称"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_res_partner__x_translate_name
+msgid "Partner Multilingual Name"
+msgstr "合作伙伴的多语言名称"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_hr_employee_category__name
+msgid "Tag Name"
+msgstr "标签名称"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,help:adam_system_enhancement.field_res_company__x_translate_name
+msgid "The multilingual name of the company."
+msgstr "公司的多语言名称。"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,help:adam_system_enhancement.field_hr_employee__x_translate_name
+msgid "The multilingual name of the employee."
+msgstr "员工的多语言姓名。"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,help:adam_system_enhancement.field_res_partner__x_translate_name
+msgid "The multilingual name of the partner."
+msgstr "合作伙伴的多语言名称。"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,help:adam_system_enhancement.field_res_users__x_translate_name
+msgid "The multilingual name of the user."
+msgstr "用户的多语言名称。"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,help:adam_system_enhancement.field_hr_employee__x_employee_code
+msgid "Unique Employee Code"
+msgstr "唯一员工编号"
+
+#. module: adam_system_enhancement
+#: model:ir.model,name:adam_system_enhancement.model_res_users
+msgid "User"
+msgstr "用户"
+
+#. module: adam_system_enhancement
+#: model:ir.model.fields,field_description:adam_system_enhancement.field_res_users__x_translate_name
+msgid "User Multilingual Name"
+msgstr "用户多语言名称"
+
+#. module: adam_system_enhancement
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_partner_form_inherit
+msgid "e.g. Brandon Freeman"
+msgstr "例如：布兰登·弗里曼"
+
+#. module: adam_system_enhancement
+#: model_terms:ir.ui.view,arch_db:adam_system_enhancement.view_partner_form_inherit
+msgid "e.g. Lumber Inc"
+msgstr "例如：Lumber Inc"
